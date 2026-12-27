@@ -5,7 +5,8 @@
     "description": "",
     "expected": [
       "Rice"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "2",
@@ -13,7 +14,8 @@
     "description": "",
     "expected": [
       "Snacks"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "3",
@@ -21,7 +23,8 @@
     "description": "",
     "expected": [
       "InstantMixes"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "4",
@@ -29,7 +32,8 @@
     "description": "Finely milled rice for cooking.",
     "expected": [
       "Flours"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "5",
@@ -38,7 +42,8 @@
     "expected": [
       "Oils",
       "Dairy"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "6",
@@ -47,7 +52,8 @@
     "expected": [
       "Bakery",
       "FrozenFoods"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "7",
@@ -56,7 +62,8 @@
     "expected": [
       "FreshProduce",
       "Herbs"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "8",
@@ -64,7 +71,8 @@
     "description": "Cooked chickpeas in a sealed metal can",
     "expected": [
       "Canned"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "9",
@@ -72,7 +80,8 @@
     "description": "Dried chickpeas in a bag",
     "expected": [
       "Lentils"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "10",
@@ -80,19 +89,22 @@
     "description": "Black tea blended with warming spices",
     "expected": [
       "Beverages"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "11",
     "name": "Dishwashing liquid",
     "description": "For cleaning dishes",
-    "expected": []
+    "expected": [],
+    "sample": "original"
   },
   {
     "id": "12",
     "name": "Classic Original",
     "description": "",
-    "expected": []
+    "expected": [],
+    "sample": "original"
   },
   {
     "id": "13",
@@ -100,7 +112,8 @@
     "description": "Dry spice blend for seasoning rice dishes",
     "expected": [
       "Spices"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "14",
@@ -108,7 +121,8 @@
     "description": "Cooking ingredient in a sealed tin",
     "expected": [
       "Canned"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "15",
@@ -116,7 +130,8 @@
     "description": "Pourable table condiment",
     "expected": [
       "Sauces"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "16",
@@ -124,7 +139,8 @@
     "description": "Pickled mango pieces in oil",
     "expected": [
       "Pickles"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "17",
@@ -132,7 +148,8 @@
     "description": "Unpopped",
     "expected": [
       "Snacks"
-    ]
+    ],
+    "sample": "original"
   },
   {
     "id": "18",
@@ -141,6 +158,294 @@
     "expected": [
       "DryFruits",
       "Snacks"
-    ]
+    ],
+    "sample": "original"
+  },
+  {
+    "id": "sample-1",
+    "name": "Swad Cumin Powder, 14 oz (400 g)",
+    "description": "14oz (400g)",
+    "expected": [
+      "Spices"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-2",
+    "name": "Coriander Seeds, 7 oz (200 g)",
+    "description": "CORIANDER SEEDS",
+    "expected": [
+      "Spices"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-3",
+    "name": "Swad Masoor Malka (Red Lentils)",
+    "description": "Swad Masoor Malka, also known as red split lentils, are a staple in South Asian kitchens, prized for their quick cooking time and versatility. These lentils are decorticated (skinless) and split, resulting in a light pink hue that turns golden-yellow upon cooking.\n\n4lbs",
+    "expected": [
+      "Lentils"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-4",
+    "name": "Swad Chana Dal, 2 lb",
+    "description": "SWAD Chana Dal 2 lb (908 g)",
+    "expected": [
+      "Lentils"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-5",
+    "name": "Premium Broken Jasmine Rice (Gạo Tấm Thượng Hạng), 5 lb (2.27 kg)",
+    "description": "Gáº¡o TÃ¡m ThÆ°á»£ng Háº¡ng Broken Jasmine Rice 5 lb",
+    "expected": [
+      "Rice"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-6",
+    "name": "Thai Hom Mali Jasmine Rice",
+    "description": "Thai Hom Mali Jasmine Rice",
+    "expected": [
+      "Rice"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-7",
+    "name": "Aashirvaad Whole Wheat Atta Flour, 4 lb (1.81 kg)",
+    "description": "",
+    "expected": [
+      "Flours"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-8",
+    "name": "Mamma Tita Pomace Olive Oil, 1 gal",
+    "description": "Mamma Tita Pomace Oil",
+    "expected": [
+      "Oils"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-9",
+    "name": "Aban Extra Virgin Olive Oil",
+    "description": "Aban Extra Virgin Olive Oil",
+    "expected": [
+      "Oils"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-10",
+    "name": "Coffee Flavored Hard Candy",
+    "description": "Coffee Candy",
+    "expected": [
+      "Snacks"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-11",
+    "name": "KCB Soonfi Cake Rusk with Fennel Seeds, 20 oz (567 g)",
+    "description": "Large ",
+    "expected": [
+      "Snacks",
+      "Bakery"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-12",
+    "name": "Unibic Sugar Free Butter Cookies, 75 g",
+    "description": "BUTTER COOKIES",
+    "expected": [
+      "Snacks",
+      "Bakery"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-13",
+    "name": "NMU Timur Ko Chhop (Sichuan Pepper Pickle), 7.05 oz (200 g)",
+    "description": "",
+    "expected": [
+      "Pickles"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-14",
+    "name": "Nepali Garden Dalle & Aap Achar (Cherry Pepper & Mango), 350 g",
+    "description": "",
+    "expected": [
+      "Pickles"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-15",
+    "name": "Deep Frozen Mixed Vegetables, 2 lb (907 g)",
+    "description": "Mixed Vegetables",
+    "expected": [
+      "FrozenFoods"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-16",
+    "name": "Frozen Tandoori Naan",
+    "description": "Tandoori Naan",
+    "expected": [
+      "FrozenFoods",
+      "Bakery"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-17",
+    "name": "Celsius Arctic Vibe Frozen Berry Energy Drink",
+    "description": "",
+    "expected": [
+      "Beverages"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-18",
+    "name": "Dunkin' French Vanilla Iced Coffee",
+    "description": "",
+    "expected": [
+      "Beverages"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-19",
+    "name": "Peeled Garlic, 16 oz (1 lb)",
+    "description": "Peeled Garlic",
+    "expected": [
+      "FreshProduce"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-20",
+    "name": "Fresh Peeled Garlic in Jar",
+    "description": "",
+    "expected": [
+      "FreshProduce"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-21",
+    "name": "Desi Natural Homestyle Dahi Whole Milk Yogurt, 2 lb (907 g)",
+    "description": "Desi Natural Homestyle Indian Dahi Whole Milk Yogurt delivers rich, creamy texture with live probiotics. This 32 oz tub is made with whole milk and contains no artificial preservatives.",
+    "expected": [
+      "Dairy"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-22",
+    "name": "KCB Sweet Bread, 16 oz (453 g)",
+    "description": "",
+    "expected": [
+      "Bakery"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-23",
+    "name": "National Kheer Mix, 155 g",
+    "description": "National Kheer Mix (155 g (5.47 oz))",
+    "expected": [
+      "InstantMixes"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-24",
+    "name": "Gits Rice Idli Breakfast Mix",
+    "description": "Gits Rice Idli Breakfast Mix",
+    "expected": [
+      "InstantMixes"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-25",
+    "name": "Swad Whole Cashews, 28 oz (800 g)",
+    "description": "Cashew ",
+    "expected": [
+      "DryFruits"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-26",
+    "name": "MDH Peacock Kasoori Methi (Dried Fenugreek Leaves), 100 g",
+    "description": "",
+    "expected": [
+      "Herbs"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-27",
+    "name": "Ghana Fresh Garden Eggs (Eggplant), 28.2 oz",
+    "description": "Ghana Fresh canned eggplant. Net wt. 28.2 oz.",
+    "expected": [
+      "Canned"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-28",
+    "name": "Chaokoh Bamboo Shoot Strips in Water, 20 oz (565 g)",
+    "description": "Canned Thai bamboo shoots, commonly used in curries and stir-fries.",
+    "expected": [
+      "Canned"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-29",
+    "name": "Patak's Spicy Tikka Masala Simmer Sauce, 15 oz (425 g)",
+    "description": "15oz",
+    "expected": [
+      "Sauces"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-30",
+    "name": "Simply Nature Organic Tomato Ketchup",
+    "description": "Simply Nature Organic Tomato Ketchup (20 oz / 567 g)",
+    "expected": [
+      "Sauces"
+    ],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-31",
+    "name": "Mead No. 10 White Envelopes, 50 Count",
+    "description": "White Envelopes",
+    "expected": [],
+    "sample": "inventory"
+  },
+  {
+    "id": "sample-32",
+    "name": "Duracell D Batteries",
+    "description": "",
+    "expected": [],
+    "sample": "inventory"
   }
 ]

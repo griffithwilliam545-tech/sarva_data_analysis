@@ -79,8 +79,8 @@ def inventory(path, size=50, seed=42):
 
 def run(key, items, dataset="benchmark", temperature=0, progress=print):
     model, method, think = EXPERIMENTS[key]
-    tags = read(ROOT / "prompts/allowed_tags.json")
-    filename = "category_fit_10.txt" if method == "direct" else "category_fit_decomposed.txt"
+    tags = read(ROOT / "prompts/tags_and_def.json")
+    filename = "category_fit_direct.txt" if method == "direct" else "category_fit_decomposed.txt"
     prompt = (ROOT / "prompts" / filename).read_text(encoding="utf-8-sig").strip()
     system = prompt + "\nDefinitions:\n" + json.dumps(tags, ensure_ascii=False)
     schema = schema_for(tags) if method == "decomposed" else {

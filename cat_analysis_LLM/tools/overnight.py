@@ -27,11 +27,11 @@ def keep_awake():
 def score_inventory(items, progress=print, *, experiment="D"):
     if experiment not in ("D", "E"):
         raise ValueError("Choose overnight experiment D or E")
-    prompt = "category_fit_10.txt" if experiment == "E" else "category_fit_decomposed.txt"
+    prompt = "category_fit_direct.txt" if experiment == "E" else "category_fit_decomposed.txt"
     if not items or len({p["id"] for p in items}) != len(items):
         raise ValueError("Expected products with unique IDs")
     inputs = [items, EXPERIMENTS[experiment], *( (ROOT / "prompts" / name).read_text(encoding="utf-8-sig")
-              for name in ("allowed_tags.json", prompt) )]
+              for name in ("tags_and_def.json", prompt) )]
     token = hashlib.sha256(json.dumps(inputs).encode()).hexdigest()[:12]
     folder = ROOT / "output" / f"overnight_{experiment}_{token}"
     folder.mkdir(parents=True, exist_ok=True)

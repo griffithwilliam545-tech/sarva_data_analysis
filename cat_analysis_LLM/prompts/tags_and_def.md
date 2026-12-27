@@ -4,7 +4,7 @@ Classify the product as sold. A product can fit several categories or none.
 
 For example, frozen baked naan fits **Frozen Foods** and **Bakery**. Masala chips fit **Snacks**. The flavor alone does not qualify them for **Spices**.
 
-[Edit the source definitions](allowed_tags.json)
+[Edit the source definitions](tags_and_def.json)
 
 ## Jump to a category
 

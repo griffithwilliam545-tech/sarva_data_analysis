@@ -7,11 +7,15 @@ from tools import workflow as w
 
 class WorkflowTests(unittest.TestCase):
     def test_inventory_benchmark(self):
-        rows = w.read(w.ROOT / 'data/benchmark_inventory.json')
+        records = w.read(w.ROOT / 'data/benchmark.json')
+        self.assertEqual(len(records), 50)
+        self.assertEqual(len({row['id'] for row in records}), 50)
+        self.assertEqual(sum(row['sample'] == 'original' for row in records), 18)
+        rows = [row for row in records if row['sample'] == 'inventory']
         self.assertEqual(len(rows), 32)
         self.assertEqual(len({row['id'] for row in rows}), len(rows))
         self.assertEqual({tag for row in rows for tag in row['expected']},
-                         set(w.read(w.ROOT / 'prompts/allowed_tags.json')))
+                         set(w.read(w.ROOT / 'prompts/tags_and_def.json')))
         self.assertTrue(any(not row['expected'] for row in rows))
         self.assertTrue(any(len(row['expected']) > 1 for row in rows))
 
@@ -45,8 +49,8 @@ class WorkflowTests(unittest.TestCase):
 
     def test_resume_and_prompt(self):
         with TemporaryDirectory() as tmp, patch.object(w,"ROOT",Path(tmp)), patch.object(w,"Client") as client:
-            w.save(w.ROOT/"prompts/allowed_tags.json", {"Rice":"Rice grains"})
-            (w.ROOT/"prompts/category_fit_10.txt").write_text("Classify")
+            w.save(w.ROOT/"prompts/tags_and_def.json", {"Rice":"Rice grains"})
+            (w.ROOT/"prompts/category_fit_direct.txt").write_text("Classify")
             client.return_value.generate.return_value = Mock(response='{"Rice":9}')
             items = [{"name":"Rice","expected":["Rice"],"tags":["old"],"id":"1"}]
             w.run("C",items,progress=None)
@@ -62,7 +66,7 @@ class WorkflowTests(unittest.TestCase):
     def test_overnight_resume(self):
         from tools import overnight as o
         with TemporaryDirectory() as tmp, patch.object(w, "ROOT", Path(tmp)), patch.object(o, "ROOT", Path(tmp)), patch.object(w, "Client") as client, patch.object(o, "keep_awake"):
-            w.save(w.ROOT/"prompts/allowed_tags.json", {"Rice":"Rice grains"})
+            w.save(w.ROOT/"prompts/tags_and_def.json", {"Rice":"Rice grains"})
             (w.ROOT/"prompts/category_fit_decomposed.txt").write_text("Classify")
             items = [dict(id=str(i), name="Rice") for i in range(105)]
             generate = client.return_value.generate
@@ -82,8 +86,8 @@ class WorkflowTests(unittest.TestCase):
     def test_overnight_e(self):
         from tools import overnight as o
         with TemporaryDirectory() as tmp, patch.object(w, "ROOT", Path(tmp)), patch.object(o, "ROOT", Path(tmp)), patch.object(w, "Client") as client, patch.object(o, "keep_awake"):
-            w.save(w.ROOT/"prompts/allowed_tags.json", {"Rice":"Rice grains"})
-            (w.ROOT/"prompts/category_fit_10.txt").write_text("Direct scoring")
+            w.save(w.ROOT/"prompts/tags_and_def.json", {"Rice":"Rice grains"})
+            (w.ROOT/"prompts/category_fit_direct.txt").write_text("Direct scoring")
             generate = client.return_value.generate
             generate.return_value = Mock(response='{"Rice":9}')
             items = [dict(id="1", name="Rice")]
