@@ -1,0 +1,6 @@
+-r base.txt
+google-cloud-firestore>=2.16,<3
+tzdata
+xlsxwriter
+
+python-dotenv>=1.0

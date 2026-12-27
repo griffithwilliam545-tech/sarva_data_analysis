@@ -77,8 +77,8 @@ def inventory(path, size=50, seed=42):
     return items if size is None else random.Random(seed).sample(items, min(size, len(items)))
 
 
-def run(key, items, dataset="benchmark", temperature=0, progress=print):
-    model, method, think = EXPERIMENTS[key]
+def run(key, items, dataset="benchmark", temperature=0, progress=print, *, settings=None):
+    model, method, think = EXPERIMENTS[key] if settings is None else settings
     tags = read(ROOT / "prompts/tags_and_def.json")
     filename = "category_fit_direct.txt" if method == "direct" else "category_fit_decomposed.txt"
     prompt = (ROOT / "prompts" / filename).read_text(encoding="utf-8-sig").strip()

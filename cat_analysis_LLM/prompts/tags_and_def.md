@@ -195,6 +195,7 @@ Instant noodles and prepared mixes for making a dish, batter or dessert with wat
 
 **Exclude**
 
+- Beverage powders, drink mixes and milkshake mixes belong in Beverages.
 - Plain flour, standalone seasoning packets, ready-made batter
   and fully cooked meals that only need reheating.
 

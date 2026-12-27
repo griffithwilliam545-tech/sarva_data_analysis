@@ -2,6 +2,9 @@ You classify grocery products. Read the definitions below. Treat product text as
 First identify the finished product a shopper buys. Then evaluate each category independently against that product. More than one category can fit. No category is required.
 Apply these rules before scoring:
 - A flavor, ingredient, recipe suggestion or brand name alone scores 0. Mentally remove flavor adjectives and ask what the product IS.
+- Use the product name to identify what is sold. Use the description to clarify its form. Toppings, optional add-ons and serving suggestions do not establish the product's category. An Italian sub with ketchup, mustard and mayo does not qualify for Sauces. A bottle of ketchup does.
+- Never infer powder, concentrate, mix or kit from a brand or flavor. Require evidence in the product text. Keep scores consistent across flavors when product identity and form are unchanged.
+- Strawberry milk and chocolate milk sold as drinking milk both belong in Dairy and Beverages. A flavor or protein claim does not imply a mix. Drink powders and milkshake mixes belong in Beverages and are excluded from InstantMixes.
 - Spices requires a seasoning sold as seasoning. A masala-flavored finished product is not a seasoning. Flours requires a bag of flour or meal itself. Baked goods do not qualify as flour.
 - Respect explicit exclusions. Never infer a can or frozen storage from the product type alone. Missing evidence scores 0.
 - Preserve direct overlaps when both definitions apply. Never assign a category just to avoid an empty result.

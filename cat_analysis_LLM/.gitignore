@@ -4,3 +4,6 @@ __pycache__/
 .env
 output/
 data/inventory.json
+
+uploads/
+data/
