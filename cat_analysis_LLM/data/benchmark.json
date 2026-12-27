@@ -1,0 +1,146 @@
+[
+  {
+    "id": "1",
+    "name": "Daawat Ultima Basmati Rice, 10 lb",
+    "description": "",
+    "expected": [
+      "Rice"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Lay's India's Magic Masala Potato Chips",
+    "description": "",
+    "expected": [
+      "Snacks"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Maggi 2-Minute Masala Instant Noodles",
+    "description": "",
+    "expected": [
+      "InstantMixes"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Rice Flour",
+    "description": "Finely milled rice for cooking.",
+    "expected": [
+      "Flours"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Ghee",
+    "description": "Clarified butter for cooking",
+    "expected": [
+      "Oils",
+      "Dairy"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Garlic Naan",
+    "description": "Fully baked flatbread. Keep frozen.",
+    "expected": [
+      "Bakery",
+      "FrozenFoods"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Fresh cilantro",
+    "description": "Fresh bunch of coriander leaves",
+    "expected": [
+      "FreshProduce",
+      "Herbs"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Chickpeas",
+    "description": "Cooked chickpeas in a sealed metal can",
+    "expected": [
+      "Canned"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Chickpeas",
+    "description": "Dried chickpeas in a bag",
+    "expected": [
+      "Lentils"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Masala Tea",
+    "description": "Black tea blended with warming spices",
+    "expected": [
+      "Beverages"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Dishwashing liquid",
+    "description": "For cleaning dishes",
+    "expected": []
+  },
+  {
+    "id": "12",
+    "name": "Classic Original",
+    "description": "",
+    "expected": []
+  },
+  {
+    "id": "13",
+    "name": "Chicken Biryani Masala",
+    "description": "Dry spice blend for seasoning rice dishes",
+    "expected": [
+      "Spices"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Coconut Milk",
+    "description": "Cooking ingredient in a sealed tin",
+    "expected": [
+      "Canned"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Chili Garlic Sauce",
+    "description": "Pourable table condiment",
+    "expected": [
+      "Sauces"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Mango Achar",
+    "description": "Pickled mango pieces in oil",
+    "expected": [
+      "Pickles"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Popcorn kernels",
+    "description": "Unpopped",
+    "expected": [
+      "Snacks"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Roasted Almonds",
+    "description": "Ready-to-eat snack pack",
+    "expected": [
+      "DryFruits",
+      "Snacks"
+    ]
+  }
+]

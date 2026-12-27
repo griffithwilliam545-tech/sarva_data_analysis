@@ -1,0 +1,5 @@
+ipykernel
+ipywidgets>=8
+matplotlib
+pandas
+ollama>=0.6.3
